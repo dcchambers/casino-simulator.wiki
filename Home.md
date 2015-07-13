@@ -1,2 +1,1 @@
-Welcome to the casino-simulator wiki!
-
+Casino Simulator wiki.
