@@ -1,3 +1,4 @@
+### Casino Rooms
 * Casino Floor
 * High Roller Room
 * Bar
@@ -6,3 +7,9 @@
 * Security Office
 * Cashier's Cage
 * Vault
+
+### Casino Stats/Levels
+* Cash
+* Reputation
+* Luxury level
+* Style
