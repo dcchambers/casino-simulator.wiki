@@ -1,4 +1,4 @@
-# List of Games:
+## List of Games:
 * Blackjack
 * Slots
 * Craps
