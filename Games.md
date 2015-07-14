@@ -8,6 +8,7 @@
 
 ### Blackjack
 Dealer: 1
+
 Max Players: 6
 
 ### Slot Machine
