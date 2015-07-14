@@ -12,6 +12,7 @@ Max Players: 6
 
 ### Slot Machine
 Dealer: 0
+
 Max Players: 1
 
 ### Craps
